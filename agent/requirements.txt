@@ -1,0 +1,2 @@
+# The agent uses only the Python standard library (urllib), so there is nothing to install.
+# Optional: pytest (the tests also run with `python -m unittest`).
