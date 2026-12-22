@@ -1,0 +1,14 @@
+{
+  "name": "ai-website-change-agent",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix website/client && npm install --prefix website/server",
+    "dev": "concurrently -n client,server -c cyan,magenta \"npm run dev --prefix website/client\" \"npm run dev --prefix website/server\"",
+    "build": "npm run build --prefix website/client",
+    "start": "npm run build && npm start --prefix website/server",
+    "test": "npm test --prefix website/server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
