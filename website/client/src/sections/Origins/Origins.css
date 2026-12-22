@@ -1,0 +1,4 @@
+.origins { background: var(--accent); color: var(--dark); padding: 16px 0; scroll-margin-top: 0; }
+.origins__list { list-style: none; margin: 0 auto; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; width: min(1240px, 96vw); }
+.origins__item { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.origins__item i { font-style: normal; opacity: .55; }

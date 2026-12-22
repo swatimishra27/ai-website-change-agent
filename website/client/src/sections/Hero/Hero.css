@@ -1,0 +1,26 @@
+.hero { position: relative; display: flex; align-items: center; min-height: min(92vh, 820px); overflow: hidden; color: var(--on-dark); background: linear-gradient(100deg, color-mix(in srgb, var(--dark) 94%, transparent) 0%, color-mix(in srgb, var(--brand-dark) 80%, transparent) 55%, color-mix(in srgb, var(--brand) 55%, transparent) 100%), url('/images/beans.jpg') center / cover no-repeat, var(--dark); }
+.hero__inner { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; padding: 120px 0 72px; }
+.hero__copy { min-width: 0; }
+.hero__eyebrow { display: flex; align-items: center; gap: 12px; text-transform: uppercase; letter-spacing: .26em; font-size: .72rem; color: var(--accent); margin: 0 0 18px; }
+.hero__eyebrow::before { content: ''; width: 34px; height: 1px; background: var(--accent); }
+.hero__title { font-size: clamp(3rem, 6.8vw, 5.3rem); line-height: 1; font-weight: 600; margin: 0 0 20px; }
+.hero__title em { color: var(--accent); font-weight: 500; }
+.hero__subtitle { max-width: 470px; font-size: 1.12rem; font-weight: 300; opacity: .9; margin: 0 0 32px; }
+.hero__actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+.hero__visual { position: relative; display: grid; place-items: center; }
+.hero__photo { position: relative; width: min(380px, 100%); aspect-ratio: 4 / 5; border-radius: 190px 190px 22px 22px; }
+.hero__photo::after { content: ''; position: absolute; inset: -14px; border: 1px solid var(--accent); border-radius: 204px 204px 32px 32px; opacity: .7; pointer-events: none; }
+.hero__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; border-radius: inherit; box-shadow: 0 30px 60px color-mix(in srgb, var(--darker) 60%, transparent); }
+.hero__chip { position: absolute; padding: 9px 16px; border-radius: 999px; font-size: .82rem; font-weight: 500; color: var(--ink); background: var(--card); box-shadow: var(--shadow-md); white-space: nowrap; }
+.hero__chip--top { top: 10%; right: -10px; }
+.hero__chip--bottom { bottom: 12%; left: -18px; }
+
+@media (max-width: 800px) {
+  .hero__inner { grid-template-columns: 1fr; padding-top: 104px; gap: 36px; }
+  .hero__visual { order: -1; }
+  .hero__photo { width: min(250px, 66vw); }
+  .hero__chip--top { right: 4%; }
+  .hero__chip--bottom { left: 4%; }
+  .hero__actions .btn { flex: 1 1 auto; text-align: center; }
+}

@@ -1,0 +1,14 @@
+.process { background: var(--bg); }
+.process__steps { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; counter-reset: step; }
+.process__steps::before { content: ''; position: absolute; top: 28px; left: 12%; right: 12%; height: 2px; background: repeating-linear-gradient(90deg, var(--accent) 0 8px, transparent 8px 16px); }
+.process__step { position: relative; text-align: center; padding: 0 8px; }
+.process__icon { display: grid; place-items: center; width: 56px; height: 56px; margin: 0 auto 14px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); font-size: 1.5rem; box-shadow: var(--shadow-sm); position: relative; z-index: 1; }
+.process__step:hover .process__icon { background: var(--accent-soft); }
+.process__num { position: absolute; top: -10px; left: calc(50% + 14px); z-index: 2; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--brand); color: var(--on-dark); font-size: .72rem; font-weight: 700; }
+.process__step h3 { margin: 0 0 6px; font-size: 1.5rem; line-height: 1.1; }
+.process__step p { margin: 0; color: var(--muted); font-size: .96rem; font-weight: 300; }
+@media (max-width: 800px) {
+  .process__steps { grid-template-columns: 1fr 1fr; row-gap: 32px; }
+  .process__steps::before { display: none; }
+}
+@media (max-width: 480px) { .process__steps { grid-template-columns: 1fr; } }

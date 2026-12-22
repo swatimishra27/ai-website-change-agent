@@ -1,0 +1,13 @@
+.cta { padding: 0 0 72px; background: var(--bg); scroll-margin-top: 0; }
+.cta__inner { position: relative; overflow: hidden; text-align: center; padding: 56px 24px; border-radius: 28px; color: var(--on-dark); background: linear-gradient(115deg, color-mix(in srgb, var(--darker) 90%, transparent), color-mix(in srgb, var(--brand-dark) 82%, transparent) 60%, color-mix(in srgb, var(--brand) 70%, transparent)), url('/images/roaster.jpg') center / cover no-repeat, var(--dark); box-shadow: var(--shadow-lg); }
+.cta__eyebrow { margin: 0 0 8px; text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; color: var(--accent); }
+.cta__title { margin: 0 0 10px; font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.1; }
+.cta__text { margin: 0 auto 24px; max-width: 480px; opacity: .85; }
+.cta__bean { position: absolute; width: 46px; height: 28px; border-radius: 50%; background: var(--accent); opacity: .22; }
+.cta__bean::after { content: ''; position: absolute; left: 6px; right: 6px; top: 50%; height: 2px; background: var(--dark); border-radius: 2px; transform: rotate(-12deg); opacity: .6; }
+.cta__bean--1 { left: 7%; top: 22%; }
+.cta__bean--2 { right: 9%; top: 58%; width: 62px; height: 38px; }
+.cta__bean--3 { left: 18%; bottom: 14%; width: 34px; height: 21px; }
+
+
+

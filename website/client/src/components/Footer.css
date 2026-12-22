@@ -1,0 +1,52 @@
+.footer { background: var(--darker); color: var(--on-dark-muted); font-size: .96rem; }
+.footer a { color: inherit; text-decoration: none; }
+.footer a:hover { color: var(--accent); }
+.footer__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* trust strip */
+.footer__trust { background: color-mix(in srgb, var(--on-dark) 4%, var(--dark)); border-bottom: 1px solid color-mix(in srgb, var(--on-dark) 8%, transparent); }
+.footer__trust-list { list-style: none; margin: 0 auto; padding: 18px 6vw; max-width: 1180px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 28px; }
+.footer__trust-list li { display: flex; align-items: center; gap: 10px; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--on-dark); opacity: .85; }
+
+/* columns */
+.footer__main { max-width: 1180px; margin: 0 auto; padding: 56px 6vw 40px; display: grid; grid-template-columns: 1.3fr .7fr 1fr 1.3fr; gap: 40px; }
+.footer__col h3 { margin: 0 0 16px; font-size: 1.35rem; color: var(--on-dark); }
+.footer__col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.footer__col p { margin: 0 0 14px; font-weight: 300; }
+.footer__col address { font-style: normal; }
+.footer__col--brand p { max-width: 300px; }
+.footer__logo { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 14px; font-family: var(--font-display); font-size: 1.7rem; font-weight: 600; color: var(--on-dark) !important; }
+.footer__logo span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--dark); font: 600 .72rem var(--font-body); }
+
+/* social icons */
+.footer__social { display: flex !important; gap: 10px !important; margin-top: 4px !important; }
+.footer__social a { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--on-dark) 22%, transparent); }
+.footer__social a:hover { background: var(--accent); border-color: var(--accent); color: var(--dark); }
+
+/* newsletter */
+.footer__news-row { display: flex; gap: 8px; }
+.footer__news-row input { flex: 1; min-width: 0; font: inherit; padding: 11px 16px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--on-dark) 25%, transparent); background: color-mix(in srgb, var(--on-dark) 6%, transparent); color: var(--on-dark); }
+.footer__news-row input::placeholder { color: color-mix(in srgb, var(--on-dark) 45%, transparent); }
+.footer__news-row input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); }
+.footer__news-row.has-error input { border-color: var(--danger); }
+.footer__news-row .btn { padding: 11px 22px; }
+.footer__news-msg { margin: 10px 0 0 !important; font-size: .84rem; min-height: 1.3em; }
+.footer__news-msg--success { color: #8fd6a4; }
+.footer__news-msg--error { color: #f2a29b; }
+.footer__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* bottom bar */
+.footer__bottom { border-top: 1px solid color-mix(in srgb, var(--on-dark) 10%, transparent); max-width: 1180px; margin: 0 auto; padding: 20px 6vw 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; font-size: .84rem; }
+.footer__legal { display: flex; gap: 20px; opacity: .8; }
+.footer__top { display: inline-flex; align-items: center; gap: 8px; letter-spacing: .12em; text-transform: uppercase; font-size: .74rem; }
+.footer__top i { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--on-dark) 25%, transparent); font-style: normal; }
+.footer__top:hover i { background: var(--accent); color: var(--dark); border-color: var(--accent); }
+
+@media (max-width: 960px) { .footer__main { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) {
+  .footer__main { grid-template-columns: 1fr; gap: 30px; padding-top: 40px; }
+  .footer__trust-list { justify-content: flex-start; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; }
+}
+.footer__credit { flex-basis: 100%; order: 5; font-size: .76rem; opacity: .6; }
+.footer__credit a { text-decoration: underline; }
